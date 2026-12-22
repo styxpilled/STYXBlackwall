@@ -1,0 +1,21 @@
+/* greek */
+@font-face {
+  font-family: "STYX Blackwall";
+  font-display: swap;
+  src: url("STYXBlackwall-greek.woff2") format("woff2");
+  unicode-range: U+0370-03FF;
+}
+/* cyrillic */
+@font-face {
+  font-family: "STYX Blackwall";
+  font-display: swap;
+  src: url("STYXBlackwall-cyrillic.woff2") format("woff2");
+  unicode-range: U+0400-052F;
+}
+/* latin */
+@font-face {
+  font-family: "STYX Blackwall";
+  font-display: swap;
+  src: url("STYXBlackwall-latin.woff2") format("woff2");
+  unicode-range: U+0000-036F, U+1E00-1EFF, U+2000-2BFF, U+FEFF, U+FFFD;
+}

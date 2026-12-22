@@ -1,0 +1,968 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="UP01" name="Up 1" minimum="0" maximum="100" default="0">
+      <labels>
+        <label uservalue="0" name="None" elidable="true"/>
+      </labels>
+    </axis>
+    <axis tag="UP02" name="Up 2" minimum="0" maximum="100" default="0">
+      <labels>
+        <label uservalue="0" name="None" elidable="true"/>
+      </labels>
+    </axis>
+    <axis tag="DN01" name="Down 1" minimum="0" maximum="100" default="0">
+      <labels>
+        <label uservalue="0" name="None" elidable="true"/>
+      </labels>
+    </axis>
+    <axis tag="DN02" name="Down 2" minimum="0" maximum="100" default="0">
+      <labels>
+        <label uservalue="0" name="None" elidable="true"/>
+      </labels>
+    </axis>
+    <axis tag="DN03" name="Down 3" minimum="0" maximum="100" default="0">
+      <labels>
+        <label uservalue="0" name="None" elidable="true"/>
+      </labels>
+    </axis>
+    <axis tag="DIAG" name="Diagonals" minimum="0" maximum="100" default="0">
+      <labels>
+        <label uservalue="0" name="None" elidable="true"/>
+      </labels>
+    </axis>
+    <axis tag="LONG" name="Length" minimum="0" maximum="100" default="0">
+      <labels>
+        <label uservalue="0" name="Short" elidable="true"/>
+      </labels>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="STYXBlackwall-Regular.ufo" name="Regular" familyname="STYX Blackwall" stylename="Regular">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DIAG 0.500" layer="DIAG 0.500">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="50"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DIAG 0.500 long" layer="DIAG 0.500 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="50"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DIAG 1.000" layer="DIAG 1.000">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="100"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DIAG 1.000 long" layer="DIAG 1.000 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="100"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.167" layer="DN01 0.167">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="16.666667"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.167 long" layer="DN01 0.167 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="16.666667"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.200" layer="DN01 0.200">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="20"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.200 long" layer="DN01 0.200 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="20"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.333" layer="DN01 0.333">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="33.333333"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.333 long" layer="DN01 0.333 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="33.333333"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.400" layer="DN01 0.400">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="40"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.400 long" layer="DN01 0.400 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="40"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.500" layer="DN01 0.500">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="50"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.500 long" layer="DN01 0.500 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="50"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.600" layer="DN01 0.600">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="60"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.600 long" layer="DN01 0.600 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="60"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.667" layer="DN01 0.667">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="66.666667"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.667 long" layer="DN01 0.667 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="66.666667"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.800" layer="DN01 0.800">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="80"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.800 long" layer="DN01 0.800 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="80"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.833" layer="DN01 0.833">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="83.333333"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 0.833 long" layer="DN01 0.833 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="83.333333"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 1.000" layer="DN01 1.000">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="100"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN01 1.000 long" layer="DN01 1.000 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="100"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 0.200" layer="DN02 0.200">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="20"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 0.200 long" layer="DN02 0.200 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="20"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 0.333" layer="DN02 0.333">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="33.333333"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 0.333 long" layer="DN02 0.333 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="33.333333"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 0.400" layer="DN02 0.400">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="40"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 0.400 long" layer="DN02 0.400 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="40"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 0.600" layer="DN02 0.600">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="60"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 0.600 long" layer="DN02 0.600 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="60"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 0.667" layer="DN02 0.667">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="66.666667"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 0.667 long" layer="DN02 0.667 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="66.666667"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 0.800" layer="DN02 0.800">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="80"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 0.800 long" layer="DN02 0.800 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="80"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 1.000" layer="DN02 1.000">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="100"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN02 1.000 long" layer="DN02 1.000 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="100"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN03 0.167" layer="DN03 0.167">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="16.666667"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN03 0.167 long" layer="DN03 0.167 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="16.666667"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN03 0.333" layer="DN03 0.333">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="33.333333"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN03 0.333 long" layer="DN03 0.333 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="33.333333"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN03 0.500" layer="DN03 0.500">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="50"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN03 0.500 long" layer="DN03 0.500 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="50"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN03 0.667" layer="DN03 0.667">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="66.666667"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN03 0.667 long" layer="DN03 0.667 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="66.666667"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN03 0.833" layer="DN03 0.833">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="83.333333"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN03 0.833 long" layer="DN03 0.833 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="83.333333"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN03 1.000" layer="DN03 1.000">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="100"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="DN03 1.000 long" layer="DN03 1.000 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="100"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.143" layer="UP01 0.143">
+      <location>
+        <dimension name="Up 1" xvalue="14.285714"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.143 long" layer="UP01 0.143 long">
+      <location>
+        <dimension name="Up 1" xvalue="14.285714"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.286" layer="UP01 0.286">
+      <location>
+        <dimension name="Up 1" xvalue="28.571429"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.286 long" layer="UP01 0.286 long">
+      <location>
+        <dimension name="Up 1" xvalue="28.571429"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.333" layer="UP01 0.333">
+      <location>
+        <dimension name="Up 1" xvalue="33.333333"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.333 long" layer="UP01 0.333 long">
+      <location>
+        <dimension name="Up 1" xvalue="33.333333"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.429" layer="UP01 0.429">
+      <location>
+        <dimension name="Up 1" xvalue="42.857143"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.429 long" layer="UP01 0.429 long">
+      <location>
+        <dimension name="Up 1" xvalue="42.857143"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.571" layer="UP01 0.571">
+      <location>
+        <dimension name="Up 1" xvalue="57.142857"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.571 long" layer="UP01 0.571 long">
+      <location>
+        <dimension name="Up 1" xvalue="57.142857"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.667" layer="UP01 0.667">
+      <location>
+        <dimension name="Up 1" xvalue="66.666667"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.667 long" layer="UP01 0.667 long">
+      <location>
+        <dimension name="Up 1" xvalue="66.666667"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.714" layer="UP01 0.714">
+      <location>
+        <dimension name="Up 1" xvalue="71.428571"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.714 long" layer="UP01 0.714 long">
+      <location>
+        <dimension name="Up 1" xvalue="71.428571"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.857" layer="UP01 0.857">
+      <location>
+        <dimension name="Up 1" xvalue="85.714286"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 0.857 long" layer="UP01 0.857 long">
+      <location>
+        <dimension name="Up 1" xvalue="85.714286"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 1.000" layer="UP01 1.000">
+      <location>
+        <dimension name="Up 1" xvalue="100"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP01 1.000 long" layer="UP01 1.000 long">
+      <location>
+        <dimension name="Up 1" xvalue="100"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 0.143" layer="UP02 0.143">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="14.285714"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 0.143 long" layer="UP02 0.143 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="14.285714"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 0.286" layer="UP02 0.286">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="28.571429"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 0.286 long" layer="UP02 0.286 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="28.571429"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 0.429" layer="UP02 0.429">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="42.857143"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 0.429 long" layer="UP02 0.429 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="42.857143"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 0.571" layer="UP02 0.571">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="57.142857"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 0.571 long" layer="UP02 0.571 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="57.142857"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 0.714" layer="UP02 0.714">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="71.428571"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 0.714 long" layer="UP02 0.714 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="71.428571"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 0.857" layer="UP02 0.857">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="85.714286"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 0.857 long" layer="UP02 0.857 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="85.714286"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 1.000" layer="UP02 1.000">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="100"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </source>
+    <source filename="STYXBlackwall-Regular.ufo" name="UP02 1.000 long" layer="UP02 1.000 long">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="100"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="100"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Regular" familyname="STYX Blackwall" stylename="Regular">
+      <location>
+        <dimension name="Up 1" xvalue="0"/>
+        <dimension name="Up 2" xvalue="0"/>
+        <dimension name="Down 1" xvalue="0"/>
+        <dimension name="Down 2" xvalue="0"/>
+        <dimension name="Down 3" xvalue="0"/>
+        <dimension name="Diagonals" xvalue="0"/>
+        <dimension name="Length" xvalue="0"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

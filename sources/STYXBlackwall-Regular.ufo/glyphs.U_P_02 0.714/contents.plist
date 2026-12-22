@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>J</key>
+    <string>J_.glif</string>
+    <key>J.alt1</key>
+    <string>J_.alt1.glif</string>
+    <key>J.alt2</key>
+    <string>J_.alt2.glif</string>
+    <key>W</key>
+    <string>W_.glif</string>
+    <key>W.alt1</key>
+    <string>W_.alt1.glif</string>
+    <key>W.alt2</key>
+    <string>W_.alt2.glif</string>
+    <key>W.ss09</key>
+    <string>W_.ss09.glif</string>
+    <key>W.ss09.alt1</key>
+    <string>W_.ss09.alt1.glif</string>
+    <key>W.ss09.alt2</key>
+    <string>W_.ss09.alt2.glif</string>
+    <key>uni0429</key>
+    <string>uni0429.glif</string>
+    <key>uni0429.alt1</key>
+    <string>uni0429.alt1.glif</string>
+    <key>uni0429.alt2</key>
+    <string>uni0429.alt2.glif</string>
+    <key>uni042E</key>
+    <string>uni042E_.glif</string>
+    <key>uni042E.alt1</key>
+    <string>uni042E_.alt1.glif</string>
+    <key>uni042E.alt2</key>
+    <string>uni042E_.alt2.glif</string>
+  </dict>
+</plist>

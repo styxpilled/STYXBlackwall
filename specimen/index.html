@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>STYX Blackwall</title>
+    <style>
+      @font-face {
+        font-family: "B";
+        src: url("../fonts/web/STYXBlackwall.woff2") format("woff2");
+      }
+
+      * {
+        margin: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1600px;
+        background: #000;
+        color: #fff;
+      }
+      body {
+        font-family: "B";
+        padding: 230px 80px 200px;
+        font-variation-settings:
+          "UP01" 100,
+          "UP02" 44,
+          "DN01" 100,
+          "DIAG" 67;
+      }
+      p {
+        width: max-content;
+        line-height: 1;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <p>Styx Blackwall</p>
+    <script>
+      document.fonts.ready.then(() => {
+        for (const p of document.querySelectorAll("p")) {
+          p.style.fontSize = "100px";
+          p.style.fontSize = Math.min((1440 / p.offsetWidth) * 100, 270) + "px";
+        }
+        document.body.dataset.height = Math.ceil(
+          document.body.getBoundingClientRect().height,
+        );
+      });
+    </script>
+  </body>
+</html>
