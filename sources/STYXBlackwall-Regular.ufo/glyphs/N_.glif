@@ -5,6 +5,8 @@
   <unicode hex="006E"/>
   <unicode hex="039D"/>
   <unicode hex="03BD"/>
+  <unicode hex="FF2E"/>
+  <unicode hex="FF4E"/>
   <outline>
     <contour>
       <point x="190" y="25" type="line" smooth="yes"/>

@@ -2,6 +2,7 @@
 <glyph name="percent" format="2">
   <advance width="765"/>
   <unicode hex="0025"/>
+  <unicode hex="FF05"/>
   <outline>
     <contour>
       <point x="155" y="410" type="curve" smooth="yes"/>

@@ -5,6 +5,8 @@
   <unicode hex="006A"/>
   <unicode hex="0408"/>
   <unicode hex="0458"/>
+  <unicode hex="FF2A"/>
+  <unicode hex="FF4A"/>
   <outline>
     <contour>
       <point x="15" y="72" type="curve" smooth="yes"/>

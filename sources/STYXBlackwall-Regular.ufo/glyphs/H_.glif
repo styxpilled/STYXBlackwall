@@ -7,6 +7,8 @@
   <unicode hex="043D"/>
   <unicode hex="0397"/>
   <unicode hex="03B7"/>
+  <unicode hex="FF28"/>
+  <unicode hex="FF48"/>
   <outline>
     <contour>
       <point x="229" y="680" type="line" smooth="yes"/>

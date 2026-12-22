@@ -5,6 +5,7 @@
   <unicode hex="00AD"/>
   <unicode hex="2010"/>
   <unicode hex="2011"/>
+  <unicode hex="FF0D"/>
   <outline>
     <contour>
       <point x="85" y="332" type="line" smooth="yes"/>

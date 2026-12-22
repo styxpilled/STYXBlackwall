@@ -2,6 +2,7 @@
 <glyph name="underscore" format="2">
   <advance width="500"/>
   <unicode hex="005F"/>
+  <unicode hex="FF3F"/>
   <outline>
     <contour>
       <point x="0" y="-130" type="line" smooth="yes"/>

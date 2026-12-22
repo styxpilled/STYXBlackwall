@@ -80,5 +80,49 @@
     <string>uni0429.alt1.glif</string>
     <key>uni0429.alt2</key>
     <string>uni0429.alt2.glif</string>
+    <key>uni306D</key>
+    <string>uni306D_.glif</string>
+    <key>uni307B</key>
+    <string>uni307B_.glif</string>
+    <key>uni307C</key>
+    <string>uni307C_.glif</string>
+    <key>uni307D</key>
+    <string>uni307D_.glif</string>
+    <key>uni308F</key>
+    <string>uni308F_.glif</string>
+    <key>uni30AD</key>
+    <string>uni30A_D_.glif</string>
+    <key>uni30AE</key>
+    <string>uni30A_E_.glif</string>
+    <key>uni30DB</key>
+    <string>uni30D_B_.glif</string>
+    <key>uni30DC</key>
+    <string>uni30D_C_.glif</string>
+    <key>uni30DD</key>
+    <string>uni30D_D_.glif</string>
+    <key>uni314F.0x11y0c1</key>
+    <string>uni314F_.0x11y0c1.glif</string>
+    <key>uni3150.0x11y0c2</key>
+    <string>uni3150.0x11y0c2.glif</string>
+    <key>uni3151.0x11y0c2</key>
+    <string>uni3151.0x11y0c2.glif</string>
+    <key>uni3152.0x11y0c1</key>
+    <string>uni3152.0x11y0c1.glif</string>
+    <key>uni3153.0x11y0c2</key>
+    <string>uni3153.0x11y0c2.glif</string>
+    <key>uni3154.0x11y0c1</key>
+    <string>uni3154.0x11y0c1.glif</string>
+    <key>uni3155.0x11y0</key>
+    <string>uni3155.0x11y0.glif</string>
+    <key>uni3156.0x11y0</key>
+    <string>uni3156.0x11y0.glif</string>
+    <key>uni315C.10x4y0c2</key>
+    <string>uni315C_.10x4y0c2.glif</string>
+    <key>uni315C.11x4y0c2</key>
+    <string>uni315C_.11x4y0c2.glif</string>
+    <key>uni315C.7x4y0c2</key>
+    <string>uni315C_.7x4y0c2.glif</string>
+    <key>uni3163.0x11y0</key>
+    <string>uni3163.0x11y0.glif</string>
   </dict>
 </plist>

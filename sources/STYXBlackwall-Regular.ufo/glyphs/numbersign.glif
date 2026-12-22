@@ -2,6 +2,7 @@
 <glyph name="numbersign" format="2">
   <advance width="665"/>
   <unicode hex="0023"/>
+  <unicode hex="FF03"/>
   <outline>
     <contour>
       <point x="148" y="-18" type="line" smooth="yes"/>

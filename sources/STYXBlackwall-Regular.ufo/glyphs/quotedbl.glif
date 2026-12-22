@@ -2,6 +2,7 @@
 <glyph name="quotedbl" format="2">
   <advance width="270"/>
   <unicode hex="0022"/>
+  <unicode hex="FF02"/>
   <outline>
     <contour>
       <point x="155" y="720" type="line" smooth="yes"/>

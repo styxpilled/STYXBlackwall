@@ -5,8 +5,10 @@
   <unicode hex="006D"/>
   <unicode hex="041C"/>
   <unicode hex="043C"/>
-  <unicode hex="03BC"/>
   <unicode hex="039C"/>
+  <unicode hex="03BC"/>
+  <unicode hex="FF2D"/>
+  <unicode hex="FF4D"/>
   <outline>
     <contour>
       <point x="110" y="-30" type="line" smooth="yes"/>

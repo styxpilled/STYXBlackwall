@@ -21,7 +21,7 @@
       }
       body {
         font-family: "B";
-        padding: 230px 80px 200px;
+        padding: 230px 80px 150px;
         font-variation-settings:
           "UP01" 100,
           "UP02" 44,
@@ -33,10 +33,33 @@
         line-height: 1;
         white-space: nowrap;
       }
+      div {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 165px;
+        font-size: 107px;
+        line-height: 1;
+        white-space: nowrap;
+      }
+      [lang="ja"] {
+        font-variation-settings:
+          "UP01" 40,
+          "DN02" 100;
+      }
+      [lang="ko"] {
+        font-variation-settings:
+          "UP01" 60,
+          "DN01" 50,
+          "DN02" 80;
+      }
     </style>
   </head>
   <body>
     <p>Styx Blackwall</p>
+    <div>
+      <span lang="ja">かべのむこうがわ</span>
+      <span lang="ko">벽 너머의 세계</span>
+    </div>
     <script>
       document.fonts.ready.then(() => {
         for (const p of document.querySelectorAll("p")) {

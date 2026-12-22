@@ -3,10 +3,12 @@
   <advance width="558"/>
   <unicode hex="0050"/>
   <unicode hex="0070"/>
-  <unicode hex="0440"/>
   <unicode hex="0420"/>
+  <unicode hex="0440"/>
   <unicode hex="03A1"/>
   <unicode hex="03C1"/>
+  <unicode hex="FF30"/>
+  <unicode hex="FF50"/>
   <outline>
     <contour>
       <point x="182" y="660" type="curve"/>

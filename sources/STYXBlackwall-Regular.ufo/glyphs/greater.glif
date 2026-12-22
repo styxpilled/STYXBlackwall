@@ -2,6 +2,7 @@
 <glyph name="greater" format="2">
   <advance width="635"/>
   <unicode hex="003E"/>
+  <unicode hex="FF1E"/>
   <outline>
     <contour>
       <point x="100" y="592" type="line" smooth="yes"/>

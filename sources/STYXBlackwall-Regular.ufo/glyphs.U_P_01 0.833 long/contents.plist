@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>uni30D2</key>
+    <string>uni30D_2.glif</string>
+    <key>uni30D3</key>
+    <string>uni30D_3.glif</string>
+    <key>uni30D4</key>
+    <string>uni30D_4.glif</string>
+    <key>uni30DB</key>
+    <string>uni30D_B_.glif</string>
+    <key>uni30DC</key>
+    <string>uni30D_C_.glif</string>
+    <key>uni30DD</key>
+    <string>uni30D_D_.glif</string>
+  </dict>
+</plist>

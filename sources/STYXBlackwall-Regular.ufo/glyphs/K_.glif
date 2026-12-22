@@ -3,10 +3,12 @@
   <advance width="664"/>
   <unicode hex="004B"/>
   <unicode hex="006B"/>
-  <unicode hex="043A"/>
   <unicode hex="041A"/>
-  <unicode hex="03BA"/>
+  <unicode hex="043A"/>
   <unicode hex="039A"/>
+  <unicode hex="03BA"/>
+  <unicode hex="FF2B"/>
+  <unicode hex="FF4B"/>
   <unicode hex="0138"/>
   <outline>
     <contour>

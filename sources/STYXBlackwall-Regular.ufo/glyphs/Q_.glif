@@ -3,6 +3,8 @@
   <advance width="799"/>
   <unicode hex="0051"/>
   <unicode hex="0071"/>
+  <unicode hex="FF31"/>
+  <unicode hex="FF51"/>
   <outline>
     <contour>
       <point x="128" y="490" type="curve"/>

@@ -2,6 +2,7 @@
 <glyph name="backslash" format="2">
   <advance width="502"/>
   <unicode hex="005C"/>
+  <unicode hex="FF3C"/>
   <outline>
     <contour>
       <point x="392" y="-47" type="line" smooth="yes"/>

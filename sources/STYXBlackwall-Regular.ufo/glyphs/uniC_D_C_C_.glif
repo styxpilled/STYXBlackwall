@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniCDCC" format="2">
+  <advance width="1015"/>
+  <unicode hex="CDCC"/>
+  <outline>
+    <component base="uni314A.7x7y4" xOffset="50"/>
+    <component base="uni315C.7x4y0" xOffset="50"/>
+    <component base="uni3154.0x11y0" xOffset="575"/>
+  </outline>
+</glyph>

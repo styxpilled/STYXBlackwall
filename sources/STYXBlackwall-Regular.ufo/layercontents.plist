@@ -334,5 +334,397 @@
       <string>DN03 0.500 long</string>
       <string>glyphs.D_N_03 0.500 long</string>
     </array>
+    <array>
+      <string>UP02 0.111</string>
+      <string>glyphs.U_P_02 0.111</string>
+    </array>
+    <array>
+      <string>UP02 0.111 long</string>
+      <string>glyphs.U_P_02 0.111 long</string>
+    </array>
+    <array>
+      <string>UP01 0.083</string>
+      <string>glyphs.U_P_01 0.083</string>
+    </array>
+    <array>
+      <string>UP01 0.083 long</string>
+      <string>glyphs.U_P_01 0.083 long</string>
+    </array>
+    <array>
+      <string>UP01 0.167</string>
+      <string>glyphs.U_P_01 0.167</string>
+    </array>
+    <array>
+      <string>UP01 0.167 long</string>
+      <string>glyphs.U_P_01 0.167 long</string>
+    </array>
+    <array>
+      <string>UP01 0.250</string>
+      <string>glyphs.U_P_01 0.250</string>
+    </array>
+    <array>
+      <string>UP01 0.250 long</string>
+      <string>glyphs.U_P_01 0.250 long</string>
+    </array>
+    <array>
+      <string>DN02 0.500</string>
+      <string>glyphs.D_N_02 0.500</string>
+    </array>
+    <array>
+      <string>DN02 0.500 long</string>
+      <string>glyphs.D_N_02 0.500 long</string>
+    </array>
+    <array>
+      <string>UP01 0.417</string>
+      <string>glyphs.U_P_01 0.417</string>
+    </array>
+    <array>
+      <string>UP01 0.417 long</string>
+      <string>glyphs.U_P_01 0.417 long</string>
+    </array>
+    <array>
+      <string>UP01 0.500</string>
+      <string>glyphs.U_P_01 0.500</string>
+    </array>
+    <array>
+      <string>UP01 0.500 long</string>
+      <string>glyphs.U_P_01 0.500 long</string>
+    </array>
+    <array>
+      <string>UP01 0.583</string>
+      <string>glyphs.U_P_01 0.583</string>
+    </array>
+    <array>
+      <string>UP01 0.583 long</string>
+      <string>glyphs.U_P_01 0.583 long</string>
+    </array>
+    <array>
+      <string>UP02 0.222</string>
+      <string>glyphs.U_P_02 0.222</string>
+    </array>
+    <array>
+      <string>UP02 0.222 long</string>
+      <string>glyphs.U_P_02 0.222 long</string>
+    </array>
+    <array>
+      <string>UP02 0.333</string>
+      <string>glyphs.U_P_02 0.333</string>
+    </array>
+    <array>
+      <string>UP02 0.333 long</string>
+      <string>glyphs.U_P_02 0.333 long</string>
+    </array>
+    <array>
+      <string>UP02 0.444</string>
+      <string>glyphs.U_P_02 0.444</string>
+    </array>
+    <array>
+      <string>UP02 0.444 long</string>
+      <string>glyphs.U_P_02 0.444 long</string>
+    </array>
+    <array>
+      <string>UP01 0.750</string>
+      <string>glyphs.U_P_01 0.750</string>
+    </array>
+    <array>
+      <string>UP01 0.750 long</string>
+      <string>glyphs.U_P_01 0.750 long</string>
+    </array>
+    <array>
+      <string>UP01 0.833</string>
+      <string>glyphs.U_P_01 0.833</string>
+    </array>
+    <array>
+      <string>UP01 0.833 long</string>
+      <string>glyphs.U_P_01 0.833 long</string>
+    </array>
+    <array>
+      <string>UP01 0.917</string>
+      <string>glyphs.U_P_01 0.917</string>
+    </array>
+    <array>
+      <string>UP01 0.917 long</string>
+      <string>glyphs.U_P_01 0.917 long</string>
+    </array>
+    <array>
+      <string>UP02 0.556</string>
+      <string>glyphs.U_P_02 0.556</string>
+    </array>
+    <array>
+      <string>UP02 0.556 long</string>
+      <string>glyphs.U_P_02 0.556 long</string>
+    </array>
+    <array>
+      <string>UP02 0.667</string>
+      <string>glyphs.U_P_02 0.667</string>
+    </array>
+    <array>
+      <string>UP02 0.667 long</string>
+      <string>glyphs.U_P_02 0.667 long</string>
+    </array>
+    <array>
+      <string>UP02 0.778</string>
+      <string>glyphs.U_P_02 0.778</string>
+    </array>
+    <array>
+      <string>UP02 0.778 long</string>
+      <string>glyphs.U_P_02 0.778 long</string>
+    </array>
+    <array>
+      <string>UP02 0.889</string>
+      <string>glyphs.U_P_02 0.889</string>
+    </array>
+    <array>
+      <string>UP02 0.889 long</string>
+      <string>glyphs.U_P_02 0.889 long</string>
+    </array>
+    <array>
+      <string>UP01 0.200</string>
+      <string>glyphs.U_P_01 0.200</string>
+    </array>
+    <array>
+      <string>UP01 0.200 long</string>
+      <string>glyphs.U_P_01 0.200 long</string>
+    </array>
+    <array>
+      <string>UP01 0.400</string>
+      <string>glyphs.U_P_01 0.400</string>
+    </array>
+    <array>
+      <string>UP01 0.400 long</string>
+      <string>glyphs.U_P_01 0.400 long</string>
+    </array>
+    <array>
+      <string>UP02 0.100</string>
+      <string>glyphs.U_P_02 0.100</string>
+    </array>
+    <array>
+      <string>UP02 0.100 long</string>
+      <string>glyphs.U_P_02 0.100 long</string>
+    </array>
+    <array>
+      <string>UP02 0.200</string>
+      <string>glyphs.U_P_02 0.200</string>
+    </array>
+    <array>
+      <string>UP02 0.200 long</string>
+      <string>glyphs.U_P_02 0.200 long</string>
+    </array>
+    <array>
+      <string>UP02 0.300</string>
+      <string>glyphs.U_P_02 0.300</string>
+    </array>
+    <array>
+      <string>UP02 0.300 long</string>
+      <string>glyphs.U_P_02 0.300 long</string>
+    </array>
+    <array>
+      <string>UP02 0.400</string>
+      <string>glyphs.U_P_02 0.400</string>
+    </array>
+    <array>
+      <string>UP02 0.400 long</string>
+      <string>glyphs.U_P_02 0.400 long</string>
+    </array>
+    <array>
+      <string>UP02 0.500</string>
+      <string>glyphs.U_P_02 0.500</string>
+    </array>
+    <array>
+      <string>UP02 0.500 long</string>
+      <string>glyphs.U_P_02 0.500 long</string>
+    </array>
+    <array>
+      <string>UP02 0.600</string>
+      <string>glyphs.U_P_02 0.600</string>
+    </array>
+    <array>
+      <string>UP02 0.600 long</string>
+      <string>glyphs.U_P_02 0.600 long</string>
+    </array>
+    <array>
+      <string>UP01 0.600</string>
+      <string>glyphs.U_P_01 0.600</string>
+    </array>
+    <array>
+      <string>UP01 0.600 long</string>
+      <string>glyphs.U_P_01 0.600 long</string>
+    </array>
+    <array>
+      <string>UP02 0.700</string>
+      <string>glyphs.U_P_02 0.700</string>
+    </array>
+    <array>
+      <string>UP02 0.700 long</string>
+      <string>glyphs.U_P_02 0.700 long</string>
+    </array>
+    <array>
+      <string>UP02 0.800</string>
+      <string>glyphs.U_P_02 0.800</string>
+    </array>
+    <array>
+      <string>UP02 0.800 long</string>
+      <string>glyphs.U_P_02 0.800 long</string>
+    </array>
+    <array>
+      <string>UP01 0.800</string>
+      <string>glyphs.U_P_01 0.800</string>
+    </array>
+    <array>
+      <string>UP01 0.800 long</string>
+      <string>glyphs.U_P_01 0.800 long</string>
+    </array>
+    <array>
+      <string>UP02 0.900</string>
+      <string>glyphs.U_P_02 0.900</string>
+    </array>
+    <array>
+      <string>UP02 0.900 long</string>
+      <string>glyphs.U_P_02 0.900 long</string>
+    </array>
+    <array>
+      <string>DN01 0.300</string>
+      <string>glyphs.D_N_01 0.300</string>
+    </array>
+    <array>
+      <string>DN01 0.300 long</string>
+      <string>glyphs.D_N_01 0.300 long</string>
+    </array>
+    <array>
+      <string>DN02 0.100</string>
+      <string>glyphs.D_N_02 0.100</string>
+    </array>
+    <array>
+      <string>DN02 0.100 long</string>
+      <string>glyphs.D_N_02 0.100 long</string>
+    </array>
+    <array>
+      <string>DN03 0.273</string>
+      <string>glyphs.D_N_03 0.273</string>
+    </array>
+    <array>
+      <string>DN03 0.364</string>
+      <string>glyphs.D_N_03 0.364</string>
+    </array>
+    <array>
+      <string>DN03 0.273 long</string>
+      <string>glyphs.D_N_03 0.273 long</string>
+    </array>
+    <array>
+      <string>DN03 0.364 long</string>
+      <string>glyphs.D_N_03 0.364 long</string>
+    </array>
+    <array>
+      <string>DN03 0.545</string>
+      <string>glyphs.D_N_03 0.545</string>
+    </array>
+    <array>
+      <string>DN03 0.636</string>
+      <string>glyphs.D_N_03 0.636</string>
+    </array>
+    <array>
+      <string>DN03 0.545 long</string>
+      <string>glyphs.D_N_03 0.545 long</string>
+    </array>
+    <array>
+      <string>DN03 0.636 long</string>
+      <string>glyphs.D_N_03 0.636 long</string>
+    </array>
+    <array>
+      <string>DN03 0.818</string>
+      <string>glyphs.D_N_03 0.818</string>
+    </array>
+    <array>
+      <string>DN03 0.909</string>
+      <string>glyphs.D_N_03 0.909</string>
+    </array>
+    <array>
+      <string>DN03 0.818 long</string>
+      <string>glyphs.D_N_03 0.818 long</string>
+    </array>
+    <array>
+      <string>DN03 0.909 long</string>
+      <string>glyphs.D_N_03 0.909 long</string>
+    </array>
+    <array>
+      <string>DN01 0.900</string>
+      <string>glyphs.D_N_01 0.900</string>
+    </array>
+    <array>
+      <string>DN01 0.900 long</string>
+      <string>glyphs.D_N_01 0.900 long</string>
+    </array>
+    <array>
+      <string>DN02 0.900</string>
+      <string>glyphs.D_N_02 0.900</string>
+    </array>
+    <array>
+      <string>DN02 0.900 long</string>
+      <string>glyphs.D_N_02 0.900 long</string>
+    </array>
+    <array>
+      <string>DN03 0.455</string>
+      <string>glyphs.D_N_03 0.455</string>
+    </array>
+    <array>
+      <string>DN03 0.455 long</string>
+      <string>glyphs.D_N_03 0.455 long</string>
+    </array>
+    <array>
+      <string>DN01 0.100</string>
+      <string>glyphs.D_N_01 0.100</string>
+    </array>
+    <array>
+      <string>DN01 0.100 long</string>
+      <string>glyphs.D_N_01 0.100 long</string>
+    </array>
+    <array>
+      <string>DN02 0.300</string>
+      <string>glyphs.D_N_02 0.300</string>
+    </array>
+    <array>
+      <string>DN02 0.300 long</string>
+      <string>glyphs.D_N_02 0.300 long</string>
+    </array>
+    <array>
+      <string>DN02 0.700</string>
+      <string>glyphs.D_N_02 0.700</string>
+    </array>
+    <array>
+      <string>DN02 0.700 long</string>
+      <string>glyphs.D_N_02 0.700 long</string>
+    </array>
+    <array>
+      <string>DN03 0.727</string>
+      <string>glyphs.D_N_03 0.727</string>
+    </array>
+    <array>
+      <string>DN03 0.727 long</string>
+      <string>glyphs.D_N_03 0.727 long</string>
+    </array>
+    <array>
+      <string>DN01 0.700</string>
+      <string>glyphs.D_N_01 0.700</string>
+    </array>
+    <array>
+      <string>DN01 0.700 long</string>
+      <string>glyphs.D_N_01 0.700 long</string>
+    </array>
+    <array>
+      <string>DN03 0.091</string>
+      <string>glyphs.D_N_03 0.091</string>
+    </array>
+    <array>
+      <string>DN03 0.091 long</string>
+      <string>glyphs.D_N_03 0.091 long</string>
+    </array>
+    <array>
+      <string>DN03 0.182</string>
+      <string>glyphs.D_N_03 0.182</string>
+    </array>
+    <array>
+      <string>DN03 0.182 long</string>
+      <string>glyphs.D_N_03 0.182 long</string>
+    </array>
   </array>
 </plist>

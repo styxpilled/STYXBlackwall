@@ -2,6 +2,7 @@
 <glyph name="colon" format="2">
   <advance width="260"/>
   <unicode hex="003A"/>
+  <unicode hex="FF1A"/>
   <outline>
     <contour>
       <point x="130" y="0" type="curve" smooth="yes"/>

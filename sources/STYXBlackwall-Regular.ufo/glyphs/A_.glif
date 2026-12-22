@@ -3,10 +3,12 @@
   <advance width="661"/>
   <unicode hex="0041"/>
   <unicode hex="0061"/>
-  <unicode hex="0430"/>
   <unicode hex="0410"/>
-  <unicode hex="03B1"/>
+  <unicode hex="0430"/>
   <unicode hex="0391"/>
+  <unicode hex="03B1"/>
+  <unicode hex="FF21"/>
+  <unicode hex="FF41"/>
   <outline>
     <contour>
       <point x="357" y="0" type="line" smooth="yes"/>

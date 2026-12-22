@@ -3,6 +3,8 @@
   <advance width="591"/>
   <unicode hex="0055"/>
   <unicode hex="0075"/>
+  <unicode hex="FF35"/>
+  <unicode hex="FF55"/>
   <outline>
     <contour>
       <point x="75" y="720" type="line" smooth="yes"/>

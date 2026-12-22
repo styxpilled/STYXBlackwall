@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniBCB5" format="2">
+  <advance width="1020"/>
+  <unicode hex="BCB5"/>
+  <outline>
+    <component base="uni3142.7x7y4" xOffset="60"/>
+    <component base="uni3154.0x7y4" xOffset="585"/>
+    <component base="uni3147.13x4y0" xOffset="60"/>
+  </outline>
+</glyph>

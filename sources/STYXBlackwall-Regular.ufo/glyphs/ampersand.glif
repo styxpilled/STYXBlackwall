@@ -2,6 +2,7 @@
 <glyph name="ampersand" format="2">
   <advance width="741"/>
   <unicode hex="0026"/>
+  <unicode hex="FF06"/>
   <outline>
     <contour>
       <point x="505" y="-34" type="line" smooth="yes"/>

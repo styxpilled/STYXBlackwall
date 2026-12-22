@@ -20,5 +20,9 @@
     <string>T_caron.alt1.glif</string>
     <key>Tcaron.alt2</key>
     <string>T_caron.alt2.glif</string>
+    <key>uni3153.0x11y0c1</key>
+    <string>uni3153.0x11y0c1.glif</string>
+    <key>uni3163.0x11y0c2</key>
+    <string>uni3163.0x11y0c2.glif</string>
   </dict>
 </plist>

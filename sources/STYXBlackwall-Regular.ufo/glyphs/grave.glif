@@ -2,6 +2,7 @@
 <glyph name="grave" format="2">
   <advance width="342"/>
   <unicode hex="0060"/>
+  <unicode hex="FF40"/>
   <outline>
     <contour>
       <point x="165" y="751" type="line" smooth="yes"/>

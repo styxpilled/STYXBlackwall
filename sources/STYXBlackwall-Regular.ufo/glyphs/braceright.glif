@@ -2,6 +2,7 @@
 <glyph name="braceright" format="2">
   <advance width="455"/>
   <unicode hex="007D"/>
+  <unicode hex="FF5D"/>
   <outline>
     <contour>
       <point x="55" y="725" type="line" smooth="yes"/>

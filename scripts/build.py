@@ -25,6 +25,8 @@ FILE, FAMILY = "STYXBlackwall", "STYX Blackwall"
 SUBSETS = {
     "greek": "U+0370-03FF",
     "cyrillic": "U+0400-052F",
+    "japanese": "U+3000-30FF,U+FF00-FFEF",
+    "korean": "U+3130-318F,U+AC00-D7AF",
     "latin": "U+0000-036F,U+1E00-1EFF,U+2000-2BFF,U+FEFF,U+FFFD",
 }
 

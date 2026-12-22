@@ -2,6 +2,7 @@
 <glyph name="semicolon" format="2">
   <advance width="260"/>
   <unicode hex="003B"/>
+  <unicode hex="FF1B"/>
   <outline>
     <contour>
       <point x="130" y="0" type="curve" smooth="yes"/>
